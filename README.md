@@ -1,14 +1,14 @@
 # 💳 Credit Card Fraud Detection
 
 ## 📌 Project Overview
-Developed a high-accuracy classification system to identify fraudulent transactions within a dataset of **280,000+ records**[cite: 18, 19]. [cite_start]The project focused on handling severe class imbalance and optimizing for **False Negatives** to ensure reliable fraud detection.
+Developed a high-accuracy classification system to identify fraudulent transactions within a dataset of **280,000+ records**. The project focused on handling severe class imbalance and optimizing for **False Negatives** to ensure reliable fraud detection.
 
 ---
 
 ## 🚀 Key Performance Metrics
-* **Accuracy:** 99.96% across classification tasks[cite: 7].
-* **Scale:** Processed 280,000+ transaction records[cite: 19].
-* **Reliability:** Improved fraud detection by evaluating Precision, Recall, and F1-score[cite: 19].
+* **Accuracy:** 99.96% across classification tasks.
+* **Scale:** Processed 280,000+ transaction records.
+* **Reliability:** Improved fraud detection by evaluating Precision, Recall, and F1-score.
 
 ---
 
